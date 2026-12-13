@@ -1,0 +1,130 @@
+{
+  "HER2ST": {
+    "Ours": {
+      "pcc_m": 0.1447,
+      "pcc_h": 0.193,
+      "mse_ln": 1.7255
+    },
+    "STFlow": {
+      "pcc_m": 0.1138,
+      "pcc_h": 0.1477,
+      "mse_ln": 1.7523
+    },
+    "TRIPLEX": {
+      "pcc_m": 0.1132,
+      "pcc_h": 0.1682,
+      "mse_ln": 1.8869
+    },
+    "mclSTExp": {
+      "pcc_m": 0.0897,
+      "pcc_h": 0.103,
+      "mse_ln": 1.8081
+    },
+    "BLEEP": {
+      "pcc_m": 0.0833,
+      "pcc_h": 0.0987,
+      "mse_ln": 1.9068
+    },
+    "HisCMCL": {
+      "pcc_m": 0.1026,
+      "pcc_h": 0.1129,
+      "mse_ln": 1.8471
+    }
+  },
+  "Alex": {
+    "Ours": {
+      "pcc_m": 0.0903,
+      "pcc_h": 0.1855,
+      "mse_ln": 0.2794
+    },
+    "STFlow": {
+      "pcc_m": 0.0584,
+      "pcc_h": 0.1142,
+      "mse_ln": 0.298
+    },
+    "TRIPLEX": {
+      "pcc_m": 0.0322,
+      "pcc_h": 0.0899,
+      "mse_ln": 0.3344
+    },
+    "mclSTExp": {
+      "pcc_m": 0.0277,
+      "pcc_h": 0.0504,
+      "mse_ln": 0.2929
+    },
+    "BLEEP": {
+      "pcc_m": 0.0399,
+      "pcc_h": 0.0862,
+      "mse_ln": 0.3083
+    },
+    "HisCMCL": {
+      "pcc_m": 0.0082,
+      "pcc_h": 0.0171,
+      "mse_ln": 0.3091
+    }
+  },
+  "HEST-ccRCC": {
+    "Ours": {
+      "pcc_m": 0.1425,
+      "pcc_h": 0.286,
+      "mse_ln": 0.4904
+    },
+    "STFlow": {
+      "pcc_m": 0.1071,
+      "pcc_h": 0.2259,
+      "mse_ln": 0.492
+    },
+    "TRIPLEX": {
+      "pcc_m": 0.0726,
+      "pcc_h": 0.1711,
+      "mse_ln": 0.5819
+    },
+    "mclSTExp": {
+      "pcc_m": 0.0622,
+      "pcc_h": 0.135,
+      "mse_ln": 0.5345
+    },
+    "BLEEP": {
+      "pcc_m": 0.0618,
+      "pcc_h": 0.1299,
+      "mse_ln": 0.5612
+    },
+    "HisCMCL": {
+      "pcc_m": 0.0286,
+      "pcc_h": 0.0571,
+      "mse_ln": 0.5436
+    }
+  },
+  "COLON MAP": {
+    "Ours": {
+      "pcc_m": 0.2292,
+      "pcc_h": 0.2931,
+      "mse_ln": 0.6698
+    },
+    "STFlow": {
+      "pcc_m": 0.1607,
+      "pcc_h": 0.1963,
+      "mse_ln": 0.7284
+    },
+    "TRIPLEX": {
+      "pcc_m": 0.171,
+      "pcc_h": 0.209,
+      "mse_ln": 0.8051
+    },
+    "mclSTExp": {
+      "pcc_m": 0.0985,
+      "pcc_h": 0.1262,
+      "mse_ln": 0.872
+    },
+    "BLEEP": {
+      "pcc_m": 0.0787,
+      "pcc_h": 0.0903,
+      "mse_ln": 0.9364
+    },
+    "HisCMCL": {
+      "pcc_m": 0.1306,
+      "pcc_h": 0.1494,
+      "mse_ln": 0.7076
+    }
+  }
+}

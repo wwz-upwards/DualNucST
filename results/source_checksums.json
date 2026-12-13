@@ -1,0 +1,13 @@
+{
+  "per_patient_metrics_sealed.csv": "22d061a834d0095539698464a0217fca59fc69335b1d68cbc41ff07c8ca0bb23",
+  "bigraph_4arm_main_and_coexpr.csv": "ae89a12e60eb08b2df917f0d35a694d93afaac28789da2be4f3e220973831517",
+  "table4_same_backbone_uni1024.csv": "f1410d729d135e9787ad629694501c3c34fa193fb0a02fc5b6ba621aebb5da91",
+  "colon_map_uni1024_table3_20261212_103920_1454548.json": "d7b811551cb6494d4c992053296766df44959fbd4e9c6942de82c95f14cdb003",
+  "wocl_her2_alex_unified.csv": "078bd1df5a736e3cb697d2cd2d2a4f26b41378aa98602f244c5aec009d8bbeef",
+  "ccrcc_contrastive_ablation_original_csv": "a3b95e8c3f9fc87b4d3299ee45007de0b102230d1088cef97cf3b4889540173d",
+  "colon_nuc_perm_per_patient.csv": "8eccb2b09ecbc739e2c93d26d53ba5267967ddc5794c455f7210234345dc5457",
+  "svg_ours_gene_axis_evidence.csv": "ddcba2867aca7828fa25d7cb306605b5c7af1d37f3d57db0e18ffe9c0a28ce6d",
+  "svg_gene_rankings.csv": "8ee666b7183c9e834156b2268559b27bb5ec631c756b801ab517ee270f89af5c",
+  "xenium_breast_4fold_manifest.json": "a69403c65d5efd1369bb2515e5910e4b898fa4ef9cd8181f7e16ecfac03cfbf9",
+  "sealed_lopo52_manifest.json": "b449e875cf6e67273505cae641745ec16adf796bf6f9cf71c80f093008c8c6b2"
+}

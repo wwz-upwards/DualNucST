@@ -1,0 +1,46 @@
+{
+  "scoring": {
+    "targets": "log10(1 + CP10K)",
+    "mse": "ln(1 + CP10K)",
+    "aggregation": "slice-equal inside donor, donor-equal inside cohort"
+  },
+  "Ours": {
+    "protocol": "factorial/full/factorial",
+    "selector": "archived validation weight; replay unshifted linear fusion then exact Gaussian Bi-Graph"
+  },
+  "STFlow": {
+    "upstream": "880c2ee",
+    "encoder": "UNI-1024 in frozen Table 2 including Alex",
+    "excluded_variant": "Alex GenBio 4608, different fold results",
+    "training_adaptation": "independent validation; fixed features; main UNI AdamW adapter",
+    "axis_limit": "historical numeric-only arrays require verified producer-axis provenance"
+  },
+  "TRIPLEX": {
+    "upstream": "4750051b",
+    "encoder": "CIGA ResNet-18",
+    "HER2ST": "7-LOPO native branch",
+    "Alex": "corrected cross-section mask accepted 6/6",
+    "HEST-ccRCC": "corrected cross-section mask accepted 24/24",
+    "COLON MAP": "corrected cross-section mask accepted 15/15",
+    "adaptation": "nearest-spot cache and validation under patient folds"
+  },
+  "mclSTExp": {
+    "upstream": "027b6aa",
+    "encoder": "DenseNet121",
+    "retrieval": "Top-200; HER2ST adapted inverse squared L2 instead of upstream L1",
+    "adaptation": "LOPO best by validation, per-fold command history incomplete"
+  },
+  "BLEEP": {
+    "upstream": "23959670",
+    "encoder": "trained ResNet50",
+    "retrieval": "uniform mean of 50 cosine-selected training spots",
+    "adaptation": "validated project-specific budget; legacy axes may be external"
+  },
+  "HisCMCL": {
+    "upstream": "38cace95",
+    "label": "HisCMCL-reimpl",
+    "encoder": "frozen UNI-1024",
+    "retrieval": "cosine Top-200 weighted inverse squared L2",
+    "adaptation": "reimplemented visual attention and batches; official HER2 retrieval uses L1 weighting"
+  }
+}

@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5ad
+*.tif
+*.tiff
+.env
+.venv/
+*.log
+.DS_Store
+data/
+runs/
+
+# The checked-in synthetic smoke-test input is intentionally small.
+!demo/synthetic_fixture.npz
+outputs/
