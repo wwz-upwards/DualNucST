@@ -1,6 +1,6 @@
 # DualNucST
 
-<!-- Insert the version-specific Zenodo DOI badge here after depositing the release. -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25143859.svg)](https://doi.org/10.5281/zenodo.25143859)
 
 DualNucST predicts spatial gene expression from H&E using nucleus-guided regression, retrieval from training expression, and spatial and gene-axis Bi-Graph refinement.
 
@@ -31,7 +31,7 @@ python scripts/reproduce_paper_tables.py --out-dir replay
 
 The script reads the included CSVs and computes Table 2 and Tables S2, S6, S7 and S8 for the available patient-level arms. Table S2 uses the PCC(M) rows. The output additionally reports paired estimates for PCC(H) and MSE(ln). It produces two-sided exact signed-rank tests, Holm adjustment within the declared comparison families, and percentile 95% confidence intervals from 10,000 paired patient bootstrap draws. The pooled analysis resamples within cohorts. Full details and current coverage are in [PROVENANCE.md](PROVENANCE.md).
 
-Use `--require-complete` to exit with status 2 when patient inputs for a reported comparison are absent. The current snapshot reproduces Table 2 and carries patient-level inputs for all Bi-Graph arms in S7, four ablation contrasts in S6, and the complete paired same-encoder comparisons for HEST-ccRCC and COLON MAP in S8. S6 and S8 still have unbundled patient-level blocks. The current manuscript also contains numeric discrepancies documented in the provenance. Source results and statistical outputs can be regenerated without GPUs.
+Use `--require-complete` to exit with status 2 when patient inputs for a reported comparison are absent. The current snapshot reproduces Table 2 and carries patient-level inputs for all Bi-Graph arms in S7, four ablation contrasts in S6, and the complete paired same-encoder comparisons for HEST-ccRCC and COLON MAP in S8. S6 and S8 still have unbundled patient-level blocks. Source results and statistical outputs can be regenerated without GPUs.
 
 ## Data and folds
 

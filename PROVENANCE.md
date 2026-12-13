@@ -24,9 +24,9 @@ The exact signed-rank calculation rounds differences to 12 decimals before omitt
 ## Manuscript reconciliation
 
 - Table 2 is reproducible from the 312 records. Alex STFlow uses the UNI-1024 result.
-- Table S2 needs distinct raw P values for COLON MAP STFlow and TRIPLEX. STFlow has 15 wins and raw P = 0.00006103515625. TRIPLEX has 14 wins and raw P = 0.0001220703125. Both adjust to 0.00030517578125.
+- Table S2 uses separate raw P values for the COLON MAP comparisons against STFlow and TRIPLEX, matching the replay. STFlow has 15 wins and raw P = 0.00006103515625. TRIPLEX has 14 wins and raw P = 0.0001220703125. Both adjust to 0.00030517578125.
 - Table S6 has patient inputs for four comparisons. Nine listed ablation blocks still need their original patient files.
-- Table S7's COLON MAP PCC(M) difference is 0.004747599, which displays as +0.0047 at four decimals.
+- The Table S7 value for the COLON MAP PCC(M) difference is +0.0047, rounded from the replay value of 0.004747599.
 - Table S8 has complete pairs for HEST-ccRCC and COLON MAP. HER2ST and Alex still need DualNucST's per-patient same-encoder inputs. The script lists missing comparisons in `coverage.csv`.
 - Tables S1, S3, S4, S5, S9 and S10 are outside the paired replay command. S1's machine-readable panels and folds are shipped as metadata.
 
