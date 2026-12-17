@@ -1,0 +1,1 @@
+# The CPU statistics replay uses the Python 3.10+ standard library.

@@ -1,0 +1,587 @@
+table,cohort,arm,metric,printed,format,page
+Table 2,HER2ST,BLEEP,pcc_m,0.0833,.4f,Main p. 5
+Table 2,HER2ST,BLEEP,pcc_h,0.0987,.4f,Main p. 5
+Table 2,HER2ST,BLEEP,mse_ln,1.9068,.4f,Main p. 5
+Table 2,Alex,BLEEP,pcc_m,0.0399,.4f,Main p. 5
+Table 2,Alex,BLEEP,pcc_h,0.0862,.4f,Main p. 5
+Table 2,Alex,BLEEP,mse_ln,0.3083,.4f,Main p. 5
+Table 2,HEST-ccRCC,BLEEP,pcc_m,0.0618,.4f,Main p. 5
+Table 2,HEST-ccRCC,BLEEP,pcc_h,0.1299,.4f,Main p. 5
+Table 2,HEST-ccRCC,BLEEP,mse_ln,0.5612,.4f,Main p. 5
+Table 2,COLON MAP,BLEEP,pcc_m,0.0787,.4f,Main p. 5
+Table 2,COLON MAP,BLEEP,pcc_h,0.0903,.4f,Main p. 5
+Table 2,COLON MAP,BLEEP,mse_ln,0.9364,.4f,Main p. 5
+Table 2,HER2ST,mclSTExp,pcc_m,0.0897,.4f,Main p. 5
+Table 2,HER2ST,mclSTExp,pcc_h,0.1030,.4f,Main p. 5
+Table 2,HER2ST,mclSTExp,mse_ln,1.8081,.4f,Main p. 5
+Table 2,Alex,mclSTExp,pcc_m,0.0277,.4f,Main p. 5
+Table 2,Alex,mclSTExp,pcc_h,0.0504,.4f,Main p. 5
+Table 2,Alex,mclSTExp,mse_ln,0.2929,.4f,Main p. 5
+Table 2,HEST-ccRCC,mclSTExp,pcc_m,0.0622,.4f,Main p. 5
+Table 2,HEST-ccRCC,mclSTExp,pcc_h,0.1350,.4f,Main p. 5
+Table 2,HEST-ccRCC,mclSTExp,mse_ln,0.5345,.4f,Main p. 5
+Table 2,COLON MAP,mclSTExp,pcc_m,0.0985,.4f,Main p. 5
+Table 2,COLON MAP,mclSTExp,pcc_h,0.1262,.4f,Main p. 5
+Table 2,COLON MAP,mclSTExp,mse_ln,0.8720,.4f,Main p. 5
+Table 2,HER2ST,HisCMCL,pcc_m,0.1026,.4f,Main p. 5
+Table 2,HER2ST,HisCMCL,pcc_h,0.1129,.4f,Main p. 5
+Table 2,HER2ST,HisCMCL,mse_ln,1.8471,.4f,Main p. 5
+Table 2,Alex,HisCMCL,pcc_m,0.0082,.4f,Main p. 5
+Table 2,Alex,HisCMCL,pcc_h,0.0171,.4f,Main p. 5
+Table 2,Alex,HisCMCL,mse_ln,0.3091,.4f,Main p. 5
+Table 2,HEST-ccRCC,HisCMCL,pcc_m,0.0286,.4f,Main p. 5
+Table 2,HEST-ccRCC,HisCMCL,pcc_h,0.0571,.4f,Main p. 5
+Table 2,HEST-ccRCC,HisCMCL,mse_ln,0.5436,.4f,Main p. 5
+Table 2,COLON MAP,HisCMCL,pcc_m,0.1306,.4f,Main p. 5
+Table 2,COLON MAP,HisCMCL,pcc_h,0.1494,.4f,Main p. 5
+Table 2,COLON MAP,HisCMCL,mse_ln,0.7076,.4f,Main p. 5
+Table 2,HER2ST,TRIPLEX,pcc_m,0.1132,.4f,Main p. 5
+Table 2,HER2ST,TRIPLEX,pcc_h,0.1682,.4f,Main p. 5
+Table 2,HER2ST,TRIPLEX,mse_ln,1.8869,.4f,Main p. 5
+Table 2,Alex,TRIPLEX,pcc_m,0.0322,.4f,Main p. 5
+Table 2,Alex,TRIPLEX,pcc_h,0.0899,.4f,Main p. 5
+Table 2,Alex,TRIPLEX,mse_ln,0.3344,.4f,Main p. 5
+Table 2,HEST-ccRCC,TRIPLEX,pcc_m,0.0726,.4f,Main p. 5
+Table 2,HEST-ccRCC,TRIPLEX,pcc_h,0.1711,.4f,Main p. 5
+Table 2,HEST-ccRCC,TRIPLEX,mse_ln,0.5819,.4f,Main p. 5
+Table 2,COLON MAP,TRIPLEX,pcc_m,0.1710,.4f,Main p. 5
+Table 2,COLON MAP,TRIPLEX,pcc_h,0.2090,.4f,Main p. 5
+Table 2,COLON MAP,TRIPLEX,mse_ln,0.8051,.4f,Main p. 5
+Table 2,HER2ST,STFlow,pcc_m,0.1138,.4f,Main p. 5
+Table 2,HER2ST,STFlow,pcc_h,0.1477,.4f,Main p. 5
+Table 2,HER2ST,STFlow,mse_ln,1.7523,.4f,Main p. 5
+Table 2,Alex,STFlow,pcc_m,0.0584,.4f,Main p. 5
+Table 2,Alex,STFlow,pcc_h,0.1142,.4f,Main p. 5
+Table 2,Alex,STFlow,mse_ln,0.2980,.4f,Main p. 5
+Table 2,HEST-ccRCC,STFlow,pcc_m,0.1071,.4f,Main p. 5
+Table 2,HEST-ccRCC,STFlow,pcc_h,0.2259,.4f,Main p. 5
+Table 2,HEST-ccRCC,STFlow,mse_ln,0.4920,.4f,Main p. 5
+Table 2,COLON MAP,STFlow,pcc_m,0.1607,.4f,Main p. 5
+Table 2,COLON MAP,STFlow,pcc_h,0.1963,.4f,Main p. 5
+Table 2,COLON MAP,STFlow,mse_ln,0.7284,.4f,Main p. 5
+Table 2,HER2ST,DualNucST,pcc_m,0.1447,.4f,Main p. 5
+Table 2,HER2ST,DualNucST,pcc_h,0.1930,.4f,Main p. 5
+Table 2,HER2ST,DualNucST,mse_ln,1.7255,.4f,Main p. 5
+Table 2,Alex,DualNucST,pcc_m,0.0903,.4f,Main p. 5
+Table 2,Alex,DualNucST,pcc_h,0.1855,.4f,Main p. 5
+Table 2,Alex,DualNucST,mse_ln,0.2794,.4f,Main p. 5
+Table 2,HEST-ccRCC,DualNucST,pcc_m,0.1425,.4f,Main p. 5
+Table 2,HEST-ccRCC,DualNucST,pcc_h,0.2860,.4f,Main p. 5
+Table 2,HEST-ccRCC,DualNucST,mse_ln,0.4904,.4f,Main p. 5
+Table 2,COLON MAP,DualNucST,pcc_m,0.2292,.4f,Main p. 5
+Table 2,COLON MAP,DualNucST,pcc_h,0.2931,.4f,Main p. 5
+Table 2,COLON MAP,DualNucST,mse_ln,0.6698,.4f,Main p. 5
+S3,HER2ST,DualNucST vs STFlow,pcc_m_mean_delta,0.0309,.4f,S-3
+S3,HER2ST,DualNucST vs STFlow,pcc_m_wins,7,.0f,S-3
+S3,HER2ST,DualNucST vs STFlow,pcc_m_p_exact_two_sided,0.0156,.4f,S-3
+S3,HER2ST,DualNucST vs STFlow,pcc_m_p_holm,0.0781,.4f,S-3
+S3,HER2ST,DualNucST vs TRIPLEX,pcc_m_mean_delta,0.0315,.4f,S-3
+S3,HER2ST,DualNucST vs TRIPLEX,pcc_m_wins,7,.0f,S-3
+S3,HER2ST,DualNucST vs TRIPLEX,pcc_m_p_exact_two_sided,0.0156,.4f,S-3
+S3,HER2ST,DualNucST vs TRIPLEX,pcc_m_p_holm,0.0781,.4f,S-3
+S3,HER2ST,DualNucST vs mclSTExp,pcc_m_mean_delta,0.0550,.4f,S-3
+S3,HER2ST,DualNucST vs mclSTExp,pcc_m_wins,7,.0f,S-3
+S3,HER2ST,DualNucST vs mclSTExp,pcc_m_p_exact_two_sided,0.0156,.4f,S-3
+S3,HER2ST,DualNucST vs mclSTExp,pcc_m_p_holm,0.0781,.4f,S-3
+S3,HER2ST,DualNucST vs BLEEP,pcc_m_mean_delta,0.0614,.4f,S-3
+S3,HER2ST,DualNucST vs BLEEP,pcc_m_wins,7,.0f,S-3
+S3,HER2ST,DualNucST vs BLEEP,pcc_m_p_exact_two_sided,0.0156,.4f,S-3
+S3,HER2ST,DualNucST vs BLEEP,pcc_m_p_holm,0.0781,.4f,S-3
+S3,HER2ST,DualNucST vs HisCMCL,pcc_m_mean_delta,0.0421,.4f,S-3
+S3,HER2ST,DualNucST vs HisCMCL,pcc_m_wins,7,.0f,S-3
+S3,HER2ST,DualNucST vs HisCMCL,pcc_m_p_exact_two_sided,0.0156,.4f,S-3
+S3,HER2ST,DualNucST vs HisCMCL,pcc_m_p_holm,0.0781,.4f,S-3
+S3,Alex,DualNucST vs STFlow,pcc_m_mean_delta,0.0319,.4f,S-3
+S3,Alex,DualNucST vs STFlow,pcc_m_wins,6,.0f,S-3
+S3,Alex,DualNucST vs STFlow,pcc_m_p_exact_two_sided,0.0313,.4f,S-3
+S3,Alex,DualNucST vs STFlow,pcc_m_p_holm,0.1563,.4f,S-3
+S3,Alex,DualNucST vs TRIPLEX,pcc_m_mean_delta,0.0581,.4f,S-4
+S3,Alex,DualNucST vs TRIPLEX,pcc_m_wins,6,.0f,S-4
+S3,Alex,DualNucST vs TRIPLEX,pcc_m_p_exact_two_sided,0.0313,.4f,S-4
+S3,Alex,DualNucST vs TRIPLEX,pcc_m_p_holm,0.1563,.4f,S-4
+S3,Alex,DualNucST vs mclSTExp,pcc_m_mean_delta,0.0626,.4f,S-4
+S3,Alex,DualNucST vs mclSTExp,pcc_m_wins,6,.0f,S-4
+S3,Alex,DualNucST vs mclSTExp,pcc_m_p_exact_two_sided,0.0313,.4f,S-4
+S3,Alex,DualNucST vs mclSTExp,pcc_m_p_holm,0.1563,.4f,S-4
+S3,Alex,DualNucST vs BLEEP,pcc_m_mean_delta,0.0504,.4f,S-3
+S3,Alex,DualNucST vs BLEEP,pcc_m_wins,6,.0f,S-3
+S3,Alex,DualNucST vs BLEEP,pcc_m_p_exact_two_sided,0.0313,.4f,S-3
+S3,Alex,DualNucST vs BLEEP,pcc_m_p_holm,0.1563,.4f,S-3
+S3,Alex,DualNucST vs HisCMCL,pcc_m_mean_delta,0.0821,.4f,S-4
+S3,Alex,DualNucST vs HisCMCL,pcc_m_wins,6,.0f,S-4
+S3,Alex,DualNucST vs HisCMCL,pcc_m_p_exact_two_sided,0.0313,.4f,S-4
+S3,Alex,DualNucST vs HisCMCL,pcc_m_p_holm,0.1563,.4f,S-4
+S3,HEST-ccRCC,DualNucST vs STFlow,pcc_m_mean_delta,0.0354,.4f,S-4
+S3,HEST-ccRCC,DualNucST vs STFlow,pcc_m_wins,23,.0f,S-4
+S3,HEST-ccRCC,DualNucST vs STFlow,pcc_m_p_exact_two_sided,3.58e-07,.2e,S-4
+S3,HEST-ccRCC,DualNucST vs STFlow,pcc_m_p_holm,5.96e-07,.2e,S-4
+S3,HEST-ccRCC,DualNucST vs TRIPLEX,pcc_m_wins,24,.0f,S-4
+S3,HEST-ccRCC,DualNucST vs TRIPLEX,pcc_m_p_exact_two_sided,1.19e-07,.2e,S-4
+S3,HEST-ccRCC,DualNucST vs TRIPLEX,pcc_m_p_holm,5.96e-07,.2e,S-4
+S3,HEST-ccRCC,DualNucST vs mclSTExp,pcc_m_wins,24,.0f,S-4
+S3,HEST-ccRCC,DualNucST vs mclSTExp,pcc_m_p_exact_two_sided,1.19e-07,.2e,S-4
+S3,HEST-ccRCC,DualNucST vs mclSTExp,pcc_m_p_holm,5.96e-07,.2e,S-4
+S3,HEST-ccRCC,DualNucST vs BLEEP,pcc_m_wins,24,.0f,S-4
+S3,HEST-ccRCC,DualNucST vs BLEEP,pcc_m_p_exact_two_sided,1.19e-07,.2e,S-4
+S3,HEST-ccRCC,DualNucST vs BLEEP,pcc_m_p_holm,5.96e-07,.2e,S-4
+S3,HEST-ccRCC,DualNucST vs HisCMCL,pcc_m_wins,24,.0f,S-4
+S3,HEST-ccRCC,DualNucST vs HisCMCL,pcc_m_p_exact_two_sided,1.19e-07,.2e,S-4
+S3,HEST-ccRCC,DualNucST vs HisCMCL,pcc_m_p_holm,5.96e-07,.2e,S-4
+S3,COLON MAP,DualNucST vs STFlow,pcc_m_mean_delta,0.0685,.4f,S-4
+S3,COLON MAP,DualNucST vs STFlow,pcc_m_wins,15,.0f,S-4
+S3,COLON MAP,DualNucST vs STFlow,pcc_m_p_exact_two_sided,6.10e-05,.2e,S-4
+S3,COLON MAP,DualNucST vs STFlow,pcc_m_p_holm,3.05e-04,.2e,S-4
+S3,COLON MAP,DualNucST vs TRIPLEX,pcc_m_mean_delta,0.0582,.4f,S-4
+S3,COLON MAP,DualNucST vs TRIPLEX,pcc_m_wins,14,.0f,S-4
+S3,COLON MAP,DualNucST vs TRIPLEX,pcc_m_p_exact_two_sided,1.22e-04,.2e,S-4
+S3,COLON MAP,DualNucST vs TRIPLEX,pcc_m_p_holm,3.05e-04,.2e,S-4
+S3,COLON MAP,DualNucST vs mclSTExp,pcc_m_wins,15,.0f,S-4
+S3,COLON MAP,DualNucST vs mclSTExp,pcc_m_p_exact_two_sided,6.10e-05,.2e,S-4
+S3,COLON MAP,DualNucST vs mclSTExp,pcc_m_p_holm,3.05e-04,.2e,S-4
+S3,COLON MAP,DualNucST vs BLEEP,pcc_m_wins,15,.0f,S-4
+S3,COLON MAP,DualNucST vs BLEEP,pcc_m_p_exact_two_sided,6.10e-05,.2e,S-4
+S3,COLON MAP,DualNucST vs BLEEP,pcc_m_p_holm,3.05e-04,.2e,S-4
+S3,COLON MAP,DualNucST vs HisCMCL,pcc_m_wins,15,.0f,S-4
+S3,COLON MAP,DualNucST vs HisCMCL,pcc_m_p_exact_two_sided,6.10e-05,.2e,S-4
+S3,COLON MAP,DualNucST vs HisCMCL,pcc_m_p_holm,3.05e-04,.2e,S-4
+S3,Pooled,DualNucST vs STFlow,pcc_m_mean_delta,0.0439,.4f,S-4
+S3,Pooled,DualNucST vs STFlow,pcc_m_wins,51,.0f,S-4
+S3,Pooled,DualNucST vs STFlow,pcc_m_p_holm,2.22e-15,.2e,S-4
+S3,Pooled,DualNucST vs TRIPLEX,pcc_m_mean_delta,0.0600,.4f,S-4
+S3,Pooled,DualNucST vs TRIPLEX,pcc_m_wins,51,.0f,S-4
+S3,Pooled,DualNucST vs TRIPLEX,pcc_m_p_holm,2.22e-15,.2e,S-4
+S3,Pooled,DualNucST vs mclSTExp,pcc_m_mean_delta,0.0894,.4f,S-4
+S3,Pooled,DualNucST vs mclSTExp,pcc_m_wins,52,.0f,S-4
+S3,Pooled,DualNucST vs mclSTExp,pcc_m_p_holm,2.22e-15,.2e,S-4
+S3,Pooled,DualNucST vs BLEEP,pcc_m_mean_delta,0.0947,.4f,S-4
+S3,Pooled,DualNucST vs BLEEP,pcc_m_wins,52,.0f,S-4
+S3,Pooled,DualNucST vs BLEEP,pcc_m_p_holm,2.22e-15,.2e,S-4
+S3,Pooled,DualNucST vs HisCMCL,pcc_m_mean_delta,0.0961,.4f,S-4
+S3,Pooled,DualNucST vs HisCMCL,pcc_m_wins,52,.0f,S-4
+S3,Pooled,DualNucST vs HisCMCL,pcc_m_p_holm,2.22e-15,.2e,S-4
+S4,HisCMCL 32-LOO,DualNucST,pcc_m,0.2681,.4f,S-4
+S4,HisCMCL 32-LOO,DualNucST,pcc_h,0.4544,.4f,S-4
+S4,HisCMCL 32-LOO,DualNucST,mse,0.5852,.4f,S-4
+S4,HisCMCL 32-LOO,HisCMCL,pcc_m,0.2430,.4f,S-4
+S4,HisCMCL 32-LOO,HisCMCL,pcc_h,0.4080,.4f,S-4
+S4,HisCMCL 32-LOO,HisCMCL,mse,0.5990,.4f,S-4
+S4,HisCMCL 32-LOO,TRIPLEX,pcc_m,0.2390,.4f,S-4
+S4,HisCMCL 32-LOO,TRIPLEX,pcc_h,0.3980,.4f,S-4
+S4,HisCMCL 32-LOO,TRIPLEX,mse,0.6127,.4f,S-4
+S4,HisCMCL 32-LOO,STFlow,pcc_m,0.2302,.4f,S-4
+S4,HisCMCL 32-LOO,STFlow,pcc_h,0.3884,.4f,S-4
+S4,HisCMCL 32-LOO,STFlow,mse,0.6120,.4f,S-4
+S4,Published HisCMCL,HisCMCL,pcc_m,0.2379,.4f,S-4
+S4,Published HisCMCL,HisCMCL,pcc_h,0.4029,.4f,S-4
+S4,Published HisCMCL,HisCMCL,mse,0.4035,.4f,S-4
+S4,Published Path2Space,Path2Space,gene_median,0.1611,.4f,S-4
+S4,Path2Space Wang 4-fold,DualNucST,pcc_m,0.1911,.4f,S-4
+S4,Path2Space Wang 4-fold,DualNucST,gene_median,0.1779,.4f,S-4
+S4,Path2Space Wang 4-fold,DualNucST,pcc_h,0.3548,.4f,S-4
+S4,Path2Space Wang 4-fold,DualNucST,mse_log10,0.0459,.4f,S-4
+S4,Path2Space Wang 4-fold,Path2Space,pcc_m,0.1516,.4f,S-4
+S4,Path2Space Wang 4-fold,Path2Space,gene_median,0.1432,.4f,S-4
+S4,Path2Space Wang 4-fold,Path2Space,pcc_h,0.2792,.4f,S-4
+S4,Path2Space Wang 4-fold,Path2Space,mse_log10,0.0447,.4f,S-4
+S4,Path2Space Wang 4-fold,STFlow,pcc_m,0.1381,.4f,S-4
+S4,Path2Space Wang 4-fold,STFlow,gene_median,0.1299,.4f,S-4
+S4,Path2Space Wang 4-fold,STFlow,pcc_h,0.2550,.4f,S-4
+S4,Path2Space Wang 4-fold,STFlow,mse_log10,0.0487,.4f,S-4
+S4,Path2Space Wang 4-fold,TRIPLEX,pcc_m,0.1146,.4f,S-4
+S4,Path2Space Wang 4-fold,TRIPLEX,gene_median,0.1101,.4f,S-4
+S4,Path2Space Wang 4-fold,TRIPLEX,pcc_h,0.2743,.4f,S-4
+S4,Path2Space Wang 4-fold,TRIPLEX,mse_log10,0.0488,.4f,S-4
+S4,Path2Space 7-LOPO,DualNucST,pcc_m,0.2027,.4f,S-4
+S4,Path2Space 7-LOPO,DualNucST,pcc_h,0.3528,.4f,S-4
+S4,Path2Space 7-LOPO,DualNucST,mse_log10,0.0559,.4f,S-4
+S4,Path2Space 7-LOPO,STFlow,pcc_m,0.1491,.4f,S-4
+S4,Path2Space 7-LOPO,STFlow,pcc_h,0.2678,.4f,S-4
+S4,Path2Space 7-LOPO,STFlow,mse_log10,0.0556,.4f,S-4
+S4,Path2Space 7-LOPO,Path2Space,pcc_m,0.1405,.4f,S-4
+S4,Path2Space 7-LOPO,Path2Space,pcc_h,0.2529,.4f,S-4
+S4,Path2Space 7-LOPO,Path2Space,mse_log10,0.0527,.4f,S-4
+S4,Path2Space 7-LOPO,TRIPLEX,pcc_m,0.1135,.4f,S-4
+S4,Path2Space 7-LOPO,TRIPLEX,pcc_h,0.2888,.4f,S-4
+S4,Path2Space 7-LOPO,TRIPLEX,mse_log10,0.0576,.4f,S-4
+S4,Path2Space Wang 4-fold,Path2Space + Bi-Graph,pcc_m,0.1631,.4f,S-5
+S4,Path2Space Wang 4-fold,DualNucST vs Path2Space,pcc_m_wins,7,.0f,S-5
+S4,Path2Space Wang 4-fold,DualNucST vs Path2Space,pcc_m_p_exact_two_sided,0.0234,.4f,S-5
+S4,Path2Space Wang 4-fold,DualNucST vs Path2Space + Bi-Graph,pcc_m_wins,6,.0f,S-5
+S4,Path2Space Wang 4-fold,DualNucST vs Path2Space + Bi-Graph,pcc_m_p_exact_two_sided,0.1484,.4f,S-5
+S4,Path2Space 7-LOPO,DualNucST vs Path2Space,pcc_m_wins,7,.0f,S-5
+S4,Path2Space 7-LOPO,DualNucST vs Path2Space,pcc_m_p_exact_two_sided,0.0156,.4f,S-5
+S4,Path2Space 7-LOPO,DualNucST vs TRIPLEX,pcc_m_wins,7,.0f,S-5
+S4,Path2Space 7-LOPO,DualNucST vs TRIPLEX,pcc_m_p_exact_two_sided,0.0156,.4f,S-5
+S5,Xenium,DualNucST,pcc_m,0.3767,.4f,S-5
+S5,Xenium,DualNucST,pcc_h,0.6374,.4f,S-5
+S5,Xenium,DualNucST,mse_log10,0.1226,.4f,S-5
+S5,Xenium,DualNucST,mse_ln,0.6498,.4f,S-5
+S5,Xenium,STFlow,pcc_m,0.3510,.4f,S-5
+S5,Xenium,STFlow,pcc_h,0.6092,.4f,S-5
+S5,Xenium,STFlow,mse_log10,0.1356,.4f,S-5
+S5,Xenium,STFlow,mse_ln,0.7189,.4f,S-5
+S5,Xenium,TRIPLEX,pcc_m,0.2728,.4f,S-5
+S5,Xenium,TRIPLEX,pcc_h,0.6085,.4f,S-5
+S5,Xenium,TRIPLEX,mse_log10,0.1552,.4f,S-5
+S5,Xenium,TRIPLEX,mse_ln,0.8229,.4f,S-5
+S4,Path2Space Wang 4-fold,DualNucST vs all three,simultaneous_pcc_m_wins,7,.0f,S-5
+S5,Xenium,DualNucST vs STFlow,pcc_m_wins,4,.0f,S-5
+S5,Xenium,DualNucST vs STFlow,pcc_h_wins,4,.0f,S-5
+S5,Xenium,DualNucST vs STFlow,mse_log10_wins,4,.0f,S-5
+S5,Xenium,DualNucST vs TRIPLEX,pcc_m_wins,4,.0f,S-5
+S5,Xenium,DualNucST vs TRIPLEX,pcc_h_wins,4,.0f,S-5
+S5,Xenium,DualNucST vs TRIPLEX,mse_log10_wins,4,.0f,S-5
+S6,Alex,TRIPLEX,pcc_m,0.0119,.4f,S-5
+S6,Alex,TRIPLEX,pcc_h,0.0204,.4f,S-5
+S6,Alex,TRIPLEX,mse_ln,0.6154,.4f,S-5
+S6,Alex,DualNucST vs TRIPLEX,pcc_m_wins,6,.0f,S-5
+S6,Alex,DualNucST vs TRIPLEX,pcc_h_wins,6,.0f,S-5
+S6,Alex,DualNucST vs TRIPLEX,mse_ln_wins,5,.0f,S-5
+S6,Alex,DualNucST vs TRIPLEX,pcc_m_p_holm,0.09375,.5f,S-5
+S6,Alex,TRIPLEX + Bi-Graph,pcc_m,0.0170,.4f,S-5
+S6,Alex,TRIPLEX + Bi-Graph,pcc_h,0.0274,.4f,S-5
+S6,Alex,TRIPLEX + Bi-Graph,mse_ln,0.6122,.4f,S-5
+S6,Alex,DualNucST vs TRIPLEX + Bi-Graph,pcc_m_wins,6,.0f,S-5
+S6,Alex,DualNucST vs TRIPLEX + Bi-Graph,pcc_h_wins,6,.0f,S-5
+S6,Alex,DualNucST vs TRIPLEX + Bi-Graph,mse_ln_wins,5,.0f,S-5
+S6,Alex,DualNucST vs TRIPLEX + Bi-Graph,pcc_m_p_holm,0.09375,.5f,S-5
+S6,Alex,STFlow,pcc_m,0.0247,.4f,S-5
+S6,Alex,STFlow,pcc_h,0.0367,.4f,S-5
+S6,Alex,STFlow,mse_ln,0.5170,.4f,S-5
+S6,Alex,DualNucST vs STFlow,pcc_m_wins,6,.0f,S-5
+S6,Alex,DualNucST vs STFlow,pcc_h_wins,6,.0f,S-5
+S6,Alex,DualNucST vs STFlow,mse_ln_wins,5,.0f,S-5
+S6,Alex,DualNucST vs STFlow,pcc_m_p_holm,0.09375,.5f,S-5
+S6,Alex,STFlow + Bi-Graph,pcc_m,0.0263,.4f,S-5
+S6,Alex,STFlow + Bi-Graph,pcc_h,0.0380,.4f,S-5
+S6,Alex,STFlow + Bi-Graph,mse_ln,0.5080,.4f,S-5
+S6,Alex,DualNucST vs STFlow + Bi-Graph,pcc_m_wins,6,.0f,S-5
+S6,Alex,DualNucST vs STFlow + Bi-Graph,pcc_h_wins,6,.0f,S-5
+S6,Alex,DualNucST vs STFlow + Bi-Graph,mse_ln_wins,5,.0f,S-5
+S6,Alex,DualNucST vs STFlow + Bi-Graph,pcc_m_p_holm,0.09375,.5f,S-5
+S6,Alex,DualNucST (Direct-only),pcc_m,0.0788,.4f,S-5
+S6,Alex,DualNucST (Direct-only),pcc_h,0.1232,.4f,S-5
+S6,Alex,DualNucST (Direct-only),mse_ln,0.4772,.4f,S-5
+S6,Alex,DualNucST vs DualNucST (Direct-only),pcc_m_wins,6,.0f,S-5
+S6,Alex,DualNucST vs DualNucST (Direct-only),pcc_h_wins,6,.0f,S-5
+S6,Alex,DualNucST vs DualNucST (Direct-only),mse_ln_wins,6,.0f,S-5
+S6,Alex,DualNucST vs DualNucST (Direct-only),pcc_m_p_holm,0.09375,.5f,S-5
+S6,Alex,DualNucST (Fusion),pcc_m,0.0882,.4f,S-5
+S6,Alex,DualNucST (Fusion),pcc_h,0.1308,.4f,S-5
+S6,Alex,DualNucST (Fusion),mse_ln,0.4635,.4f,S-5
+S6,Alex,DualNucST vs DualNucST (Fusion),pcc_m_wins,5,.0f,S-5
+S6,Alex,DualNucST vs DualNucST (Fusion),pcc_h_wins,5,.0f,S-5
+S6,Alex,DualNucST vs DualNucST (Fusion),mse_ln_wins,6,.0f,S-5
+S6,Alex,DualNucST,pcc_m,0.0916,.4f,S-5
+S6,Alex,DualNucST,pcc_h,0.1347,.4f,S-5
+S6,Alex,DualNucST,mse_ln,0.4570,.4f,S-5
+S6,Alex,TRIPLEX,median_sd_ratio,0.0034,.4f,S-5
+S6,Alex,TRIPLEX + Bi-Graph,median_sd_ratio,0.0328,.4f,S-5
+S6,Alex,DualNucST,spots,15601,.0f,S-5
+S6,Alex,DualNucST,shared_genes,101,.0f,S-5
+S7A,HER2ST,DualNucST,pcc_m,0.1447,.4f,S-6
+S7A,HER2ST,DualNucST,pcc_h,0.1930,.4f,S-6
+S7A,HER2ST,DualNucST,mse_ln,1.7255,.4f,S-6
+S7A,HER2ST,Without nuclei,pcc_m,0.1433,.4f,S-6
+S7A,HER2ST,Without nuclei,pcc_h,0.1900,.4f,S-6
+S7A,HER2ST,Without nuclei,mse_ln,1.7304,.4f,S-6
+S7A,HER2ST,Without slide calibration,pcc_m,0.1437,.4f,S-6
+S7A,HER2ST,Without slide calibration,pcc_h,0.1954,.4f,S-6
+S7A,HER2ST,Without slide calibration,mse_ln,1.7424,.4f,S-6
+S7A,HER2ST,Without contrastive loss,pcc_m,0.1410,.4f,S-6
+S7A,HER2ST,Without contrastive loss,pcc_h,0.1880,.4f,S-6
+S7A,HER2ST,Without contrastive loss,mse_ln,1.7699,.4f,S-6
+S7A,Alex,DualNucST,pcc_m,0.0903,.4f,S-6
+S7A,Alex,DualNucST,pcc_h,0.1855,.4f,S-6
+S7A,Alex,DualNucST,mse_ln,0.2794,.4f,S-6
+S7A,Alex,Without nuclei,pcc_m,0.0887,.4f,S-6
+S7A,Alex,Without nuclei,pcc_h,0.1796,.4f,S-6
+S7A,Alex,Without nuclei,mse_ln,0.2819,.4f,S-6
+S7A,Alex,Without slide calibration,pcc_m,0.0892,.4f,S-6
+S7A,Alex,Without slide calibration,pcc_h,0.1872,.4f,S-6
+S7A,Alex,Without slide calibration,mse_ln,0.2797,.4f,S-6
+S7A,Alex,Without contrastive loss,pcc_m,0.0840,.4f,S-6
+S7A,Alex,Without contrastive loss,pcc_h,0.1719,.4f,S-6
+S7A,Alex,Without contrastive loss,mse_ln,0.2810,.4f,S-6
+S7A,HEST-ccRCC,DualNucST,pcc_m,0.1425,.4f,S-6
+S7A,HEST-ccRCC,DualNucST,pcc_h,0.2860,.4f,S-6
+S7A,HEST-ccRCC,DualNucST,mse_ln,0.4904,.4f,S-6
+S7A,HEST-ccRCC,Without nuclei,pcc_m,0.1402,.4f,S-6
+S7A,HEST-ccRCC,Without nuclei,pcc_h,0.2812,.4f,S-6
+S7A,HEST-ccRCC,Without nuclei,mse_ln,0.4882,.4f,S-6
+S7A,HEST-ccRCC,Without slide calibration,pcc_m,0.1385,.4f,S-6
+S7A,HEST-ccRCC,Without slide calibration,pcc_h,0.2772,.4f,S-6
+S7A,HEST-ccRCC,Without slide calibration,mse_ln,0.4914,.4f,S-6
+S7A,HEST-ccRCC,Without contrastive loss,pcc_m,0.1363,.4f,S-6
+S7A,HEST-ccRCC,Without contrastive loss,pcc_h,0.2766,.4f,S-6
+S7A,HEST-ccRCC,Without contrastive loss,mse_ln,0.4921,.4f,S-6
+S7A,COLON MAP,DualNucST,pcc_m,0.2292,.4f,S-6
+S7A,COLON MAP,DualNucST,pcc_h,0.2931,.4f,S-6
+S7A,COLON MAP,DualNucST,mse_ln,0.6698,.4f,S-6
+S7A,COLON MAP,Without nuclei,pcc_m,0.2153,.4f,S-6
+S7A,COLON MAP,Without nuclei,pcc_h,0.2770,.4f,S-6
+S7A,COLON MAP,Without nuclei,mse_ln,0.7022,.4f,S-6
+S7A,COLON MAP,Without slide calibration,pcc_m,0.2293,.4f,S-6
+S7A,COLON MAP,Without slide calibration,pcc_h,0.2928,.4f,S-6
+S7A,COLON MAP,Without slide calibration,mse_ln,0.6702,.4f,S-6
+S7A,COLON MAP,Without contrastive loss,pcc_m,0.2125,.4f,S-6
+S7A,COLON MAP,Without contrastive loss,pcc_h,0.2737,.4f,S-6
+S7A,COLON MAP,Without contrastive loss,mse_ln,0.7342,.4f,S-6
+S7A,COLON MAP,DualNucST vs Without nuclei,pcc_m_wins,12,.0f,S-7
+S7A,COLON MAP,DualNucST vs Without nuclei,pcc_m_p_holm,0.0128,.4f,S-7
+S7A,COLON MAP,DualNucST vs Without contrastive loss,pcc_m_wins,12,.0f,S-7
+S7A,COLON MAP,DualNucST vs Without contrastive loss,pcc_m_p_holm,0.0128,.4f,S-7
+S7A,COLON MAP,DualNucST vs Without contrastive loss,pcc_h_wins,9,.0f,S-7
+S7A,COLON MAP,DualNucST vs Without contrastive loss,pcc_h_p_holm,0.0479,.4f,S-7
+S7A,COLON MAP,DualNucST vs Without contrastive loss,mse_ln_wins,13,.0f,S-7
+S7A,COLON MAP,DualNucST vs Without contrastive loss,mse_ln_p_holm,0.0128,.4f,S-7
+S7A,HEST-ccRCC,DualNucST vs Without contrastive loss,pcc_m_wins,16,.0f,S-7
+S7A,HEST-ccRCC,DualNucST vs Without contrastive loss,pcc_m_p_exact_two_sided,0.0179,.4f,S-7
+S7A,HEST-ccRCC,DualNucST vs Without contrastive loss,pcc_m_p_holm,0.0536,.4f,S-7
+S7A,COLON MAP,DualNucST vs Without slide calibration,pcc_m_p_holm,1.0000,.4f,S-7
+S7A,COLON MAP,DualNucST vs Without slide calibration,pcc_h_p_holm,1.0000,.4f,S-7
+S7A,COLON MAP,DualNucST vs Without slide calibration,mse_ln_p_holm,1.0000,.4f,S-7
+S7B,HER2ST,No graph | Direct-only,pcc_m,0.1377,.4f,S-6
+S7B,HER2ST,No graph | Direct-only,pcc_h,0.1846,.4f,S-6
+S7B,HER2ST,No graph | Direct-only,mse_ln,1.7826,.4f,S-6
+S7B,HER2ST,No graph | Retrieval-only,pcc_m,0.1292,.4f,S-6
+S7B,HER2ST,No graph | Retrieval-only,pcc_h,0.1642,.4f,S-6
+S7B,HER2ST,No graph | Retrieval-only,mse_ln,1.7853,.4f,S-6
+S7B,HER2ST,No graph | Dual-path Fusion,pcc_m,0.1404,.4f,S-6
+S7B,HER2ST,No graph | Dual-path Fusion,pcc_h,0.1869,.4f,S-6
+S7B,HER2ST,No graph | Dual-path Fusion,mse_ln,1.7506,.4f,S-6
+S7B,HER2ST,+Bi-Graph | Direct-only,pcc_m,0.1428,.4f,S-6
+S7B,HER2ST,+Bi-Graph | Direct-only,pcc_h,0.1904,.4f,S-6
+S7B,HER2ST,+Bi-Graph | Direct-only,mse_ln,1.7478,.4f,S-6
+S7B,HER2ST,+Bi-Graph | Retrieval-only,pcc_m,0.1382,.4f,S-6
+S7B,HER2ST,+Bi-Graph | Retrieval-only,pcc_h,0.1755,.4f,S-6
+S7B,HER2ST,+Bi-Graph | Retrieval-only,mse_ln,1.7536,.4f,S-6
+S7B,HER2ST,+Bi-Graph | Dual-path Fusion,pcc_m,0.1447,.4f,S-6
+S7B,HER2ST,+Bi-Graph | Dual-path Fusion,pcc_h,0.1930,.4f,S-6
+S7B,HER2ST,+Bi-Graph | Dual-path Fusion,mse_ln,1.7255,.4f,S-6
+S7B,Alex,No graph | Direct-only,pcc_m,0.0821,.4f,S-6
+S7B,Alex,No graph | Direct-only,pcc_h,0.1745,.4f,S-6
+S7B,Alex,No graph | Direct-only,mse_ln,0.3004,.4f,S-6
+S7B,Alex,No graph | Retrieval-only,pcc_m,0.0785,.4f,S-6
+S7B,Alex,No graph | Retrieval-only,pcc_h,0.1576,.4f,S-6
+S7B,Alex,No graph | Retrieval-only,mse_ln,0.2831,.4f,S-6
+S7B,Alex,No graph | Dual-path Fusion,pcc_m,0.0846,.4f,S-6
+S7B,Alex,No graph | Dual-path Fusion,pcc_h,0.1773,.4f,S-6
+S7B,Alex,No graph | Dual-path Fusion,mse_ln,0.2872,.4f,S-6
+S7B,Alex,+Bi-Graph | Direct-only,pcc_m,0.0881,.4f,S-6
+S7B,Alex,+Bi-Graph | Direct-only,pcc_h,0.1832,.4f,S-6
+S7B,Alex,+Bi-Graph | Direct-only,mse_ln,0.2864,.4f,S-6
+S7B,Alex,+Bi-Graph | Retrieval-only,pcc_m,0.0838,.4f,S-6
+S7B,Alex,+Bi-Graph | Retrieval-only,pcc_h,0.1650,.4f,S-6
+S7B,Alex,+Bi-Graph | Retrieval-only,mse_ln,0.2791,.4f,S-6
+S7B,Alex,+Bi-Graph | Dual-path Fusion,pcc_m,0.0903,.4f,S-6
+S7B,Alex,+Bi-Graph | Dual-path Fusion,pcc_h,0.1855,.4f,S-6
+S7B,Alex,+Bi-Graph | Dual-path Fusion,mse_ln,0.2794,.4f,S-6
+S7B,HEST-ccRCC,No graph | Direct-only,pcc_m,0.1378,.4f,S-6
+S7B,HEST-ccRCC,No graph | Direct-only,pcc_h,0.2783,.4f,S-6
+S7B,HEST-ccRCC,No graph | Direct-only,mse_ln,0.5156,.4f,S-6
+S7B,HEST-ccRCC,No graph | Retrieval-only,pcc_m,0.1135,.4f,S-6
+S7B,HEST-ccRCC,No graph | Retrieval-only,pcc_h,0.2237,.4f,S-6
+S7B,HEST-ccRCC,No graph | Retrieval-only,mse_ln,0.5436,.4f,S-6
+S7B,HEST-ccRCC,No graph | Dual-path Fusion,pcc_m,0.1389,.4f,S-6
+S7B,HEST-ccRCC,No graph | Dual-path Fusion,pcc_h,0.2799,.4f,S-6
+S7B,HEST-ccRCC,No graph | Dual-path Fusion,mse_ln,0.5027,.4f,S-6
+S7B,HEST-ccRCC,+Bi-Graph | Direct-only,pcc_m,0.1418,.4f,S-6
+S7B,HEST-ccRCC,+Bi-Graph | Direct-only,pcc_h,0.2848,.4f,S-6
+S7B,HEST-ccRCC,+Bi-Graph | Direct-only,mse_ln,0.4988,.4f,S-6
+S7B,HEST-ccRCC,+Bi-Graph | Retrieval-only,pcc_m,0.1191,.4f,S-6
+S7B,HEST-ccRCC,+Bi-Graph | Retrieval-only,pcc_h,0.2348,.4f,S-6
+S7B,HEST-ccRCC,+Bi-Graph | Retrieval-only,mse_ln,0.5307,.4f,S-6
+S7B,HEST-ccRCC,+Bi-Graph | Dual-path Fusion,pcc_m,0.1425,.4f,S-6
+S7B,HEST-ccRCC,+Bi-Graph | Dual-path Fusion,pcc_h,0.2860,.4f,S-6
+S7B,HEST-ccRCC,+Bi-Graph | Dual-path Fusion,mse_ln,0.4904,.4f,S-6
+S7B,COLON MAP,No graph | Direct-only,pcc_m,0.2215,.4f,S-6
+S7B,COLON MAP,No graph | Direct-only,pcc_h,0.2834,.4f,S-6
+S7B,COLON MAP,No graph | Direct-only,mse_ln,0.7062,.4f,S-6
+S7B,COLON MAP,No graph | Retrieval-only,pcc_m,0.1996,.4f,S-6
+S7B,COLON MAP,No graph | Retrieval-only,pcc_h,0.2479,.4f,S-6
+S7B,COLON MAP,No graph | Retrieval-only,mse_ln,0.7076,.4f,S-6
+S7B,COLON MAP,No graph | Dual-path Fusion,pcc_m,0.2244,.4f,S-6
+S7B,COLON MAP,No graph | Dual-path Fusion,pcc_h,0.2871,.4f,S-6
+S7B,COLON MAP,No graph | Dual-path Fusion,mse_ln,0.6837,.4f,S-6
+S7B,COLON MAP,+Bi-Graph | Direct-only,pcc_m,0.2264,.4f,S-6
+S7B,COLON MAP,+Bi-Graph | Direct-only,pcc_h,0.2894,.4f,S-6
+S7B,COLON MAP,+Bi-Graph | Direct-only,mse_ln,0.6896,.4f,S-6
+S7B,COLON MAP,+Bi-Graph | Retrieval-only,pcc_m,0.2097,.4f,S-6
+S7B,COLON MAP,+Bi-Graph | Retrieval-only,pcc_h,0.2609,.4f,S-6
+S7B,COLON MAP,+Bi-Graph | Retrieval-only,mse_ln,0.6846,.4f,S-6
+S7B,COLON MAP,+Bi-Graph | Dual-path Fusion,pcc_m,0.2292,.4f,S-6
+S7B,COLON MAP,+Bi-Graph | Dual-path Fusion,pcc_h,0.2931,.4f,S-6
+S7B,COLON MAP,+Bi-Graph | Dual-path Fusion,mse_ln,0.6698,.4f,S-6
+S7B,Pooled,No graph | Dual-path Fusion vs No graph | Direct-only,pcc_m_wins,38,.0f,S-7
+S7B,Pooled,No graph | Dual-path Fusion vs No graph | Direct-only,mse_ln_wins,46,.0f,S-7
+S7B,Pooled,No graph | Dual-path Fusion vs No graph | Direct-only,pcc_m_n_zero,3,.0f,S-7
+S7B,Pooled,No graph | Dual-path Fusion vs No graph | Direct-only,mse_ln_n_zero,3,.0f,S-7
+S7B,Pooled,+Bi-Graph | Dual-path Fusion vs +Bi-Graph | Direct-only,pcc_m_wins,36,.0f,S-7
+S7B,Pooled,+Bi-Graph | Dual-path Fusion vs +Bi-Graph | Direct-only,mse_ln_wins,43,.0f,S-7
+S7B,Pooled,+Bi-Graph | Dual-path Fusion vs +Bi-Graph | Direct-only,pcc_m_n_zero,3,.0f,S-7
+S7B,Pooled,+Bi-Graph | Dual-path Fusion vs +Bi-Graph | Direct-only,mse_ln_n_zero,3,.0f,S-7
+S8A,HER2ST,Unrefined fusion,pcc_m,0.1404,.4f,S-7
+S8A,HER2ST,Unrefined fusion,pcc_h,0.1869,.4f,S-7
+S8A,HER2ST,Unrefined fusion,mse_ln,1.7506,.4f,S-7
+S8A,HER2ST,Spatial-only,pcc_m,0.1430,.4f,S-7
+S8A,HER2ST,Spatial-only,pcc_h,0.1908,.4f,S-7
+S8A,HER2ST,Spatial-only,mse_ln,1.7294,.4f,S-7
+S8A,HER2ST,Gene-only,pcc_m,0.1428,.4f,S-7
+S8A,HER2ST,Gene-only,pcc_h,0.1891,.4f,S-7
+S8A,HER2ST,Gene-only,mse_ln,1.7432,.4f,S-7
+S8A,HER2ST,Dual-axis,pcc_m,0.1447,.4f,S-7
+S8A,HER2ST,Dual-axis,pcc_h,0.1930,.4f,S-7
+S8A,HER2ST,Dual-axis,mse_ln,1.7255,.4f,S-7
+S8A,Alex,Unrefined fusion,pcc_m,0.0846,.4f,S-7
+S8A,Alex,Unrefined fusion,pcc_h,0.1773,.4f,S-7
+S8A,Alex,Unrefined fusion,mse_ln,0.2872,.4f,S-7
+S8A,Alex,Spatial-only,pcc_m,0.0868,.4f,S-7
+S8A,Alex,Spatial-only,pcc_h,0.1812,.4f,S-7
+S8A,Alex,Spatial-only,mse_ln,0.2831,.4f,S-7
+S8A,Alex,Gene-only,pcc_m,0.0885,.4f,S-7
+S8A,Alex,Gene-only,pcc_h,0.1822,.4f,S-7
+S8A,Alex,Gene-only,mse_ln,0.2822,.4f,S-7
+S8A,Alex,Dual-axis,pcc_m,0.0903,.4f,S-7
+S8A,Alex,Dual-axis,pcc_h,0.1855,.4f,S-7
+S8A,Alex,Dual-axis,mse_ln,0.2794,.4f,S-7
+S8A,HEST-ccRCC,Unrefined fusion,pcc_m,0.1389,.4f,S-7
+S8A,HEST-ccRCC,Unrefined fusion,pcc_h,0.2799,.4f,S-7
+S8A,HEST-ccRCC,Unrefined fusion,mse_ln,0.5027,.4f,S-7
+S8A,HEST-ccRCC,Spatial-only,pcc_m,0.1408,.4f,S-7
+S8A,HEST-ccRCC,Spatial-only,pcc_h,0.2846,.4f,S-7
+S8A,HEST-ccRCC,Spatial-only,mse_ln,0.4952,.4f,S-7
+S8A,HEST-ccRCC,Gene-only,pcc_m,0.1410,.4f,S-7
+S8A,HEST-ccRCC,Gene-only,pcc_h,0.2817,.4f,S-7
+S8A,HEST-ccRCC,Gene-only,mse_ln,0.4965,.4f,S-7
+S8A,HEST-ccRCC,Dual-axis,pcc_m,0.1425,.4f,S-7
+S8A,HEST-ccRCC,Dual-axis,pcc_h,0.2860,.4f,S-7
+S8A,HEST-ccRCC,Dual-axis,mse_ln,0.4904,.4f,S-7
+S8A,COLON MAP,Unrefined fusion,pcc_m,0.2244,.4f,S-7
+S8A,COLON MAP,Unrefined fusion,pcc_h,0.2871,.4f,S-7
+S8A,COLON MAP,Unrefined fusion,mse_ln,0.6837,.4f,S-7
+S8A,COLON MAP,Spatial-only,pcc_m,0.2280,.4f,S-7
+S8A,COLON MAP,Spatial-only,pcc_h,0.2922,.4f,S-7
+S8A,COLON MAP,Spatial-only,mse_ln,0.6725,.4f,S-7
+S8A,COLON MAP,Gene-only,pcc_m,0.2259,.4f,S-7
+S8A,COLON MAP,Gene-only,pcc_h,0.2883,.4f,S-7
+S8A,COLON MAP,Gene-only,mse_ln,0.6799,.4f,S-7
+S8A,COLON MAP,Dual-axis,pcc_m,0.2292,.4f,S-7
+S8A,COLON MAP,Dual-axis,pcc_h,0.2931,.4f,S-7
+S8A,COLON MAP,Dual-axis,mse_ln,0.6698,.4f,S-7
+S8A,Alex,Dual-axis vs Unrefined fusion,ARI_mean_delta,0.0434,.4f,S-7
+S8A,Alex,Dual-axis vs Unrefined fusion,NMI_mean_delta,0.0328,.4f,S-7
+S8A,Alex,Dual-axis vs Unrefined fusion,regional_contrast_r_mean_delta,0.0240,.4f,S-7
+S8A,Alex,Spatial-only,ARI,0.2275,.4f,S-7
+S8A,Alex,Gene-only,regional_contrast_r,0.4297,.4f,S-7
+S8B,HER2ST,Measured ST,moran_i,0.0538,.4f,S-7
+S8B,HER2ST,Unrefined fusion,moran_i,0.5721,.4f,S-7
+S8B,HER2ST,DualNucST,moran_i,0.7786,.4f,S-7
+S8B,Alex,Measured ST,moran_i,0.0680,.4f,S-7
+S8B,Alex,Unrefined fusion,moran_i,0.7308,.4f,S-7
+S8B,Alex,DualNucST,moran_i,0.8641,.4f,S-7
+S8B,HEST-ccRCC,Measured ST,moran_i,0.1195,.4f,S-7
+S8B,HEST-ccRCC,Unrefined fusion,moran_i,0.7820,.4f,S-7
+S8B,HEST-ccRCC,DualNucST,moran_i,0.8910,.4f,S-7
+S8B,COLON MAP,Measured ST,moran_i,0.2076,.4f,S-7
+S8B,COLON MAP,Unrefined fusion,moran_i,0.8441,.4f,S-7
+S8B,COLON MAP,DualNucST,moran_i,0.9209,.4f,S-7
+S9,HER2ST,DualNucST,pcc_m,0.1424,.4f,S-8
+S9,HER2ST,DualNucST,pcc_h,0.1902,.4f,S-8
+S9,HER2ST,DualNucST,mse_ln,1.7207,.4f,S-8
+S9,HER2ST,STFlow,pcc_m,0.1197,.4f,S-8
+S9,HER2ST,STFlow,pcc_h,0.1521,.4f,S-8
+S9,HER2ST,STFlow,mse_ln,1.7296,.4f,S-8
+S9,HER2ST,DualNucST vs STFlow,pcc_m_wins,6,.0f,S-8
+S9,HER2ST,DualNucST vs STFlow,pcc_h_wins,5,.0f,S-8
+S9,HER2ST,DualNucST vs STFlow,mse_ln_wins,5,.0f,S-8
+S9,HER2ST,DualNucST vs STFlow,pcc_m_p_holm,0.0938,.4f,S-8
+S9,HER2ST,DualNucST vs STFlow,pcc_h_p_holm,0.2188,.4f,S-8
+S9,HER2ST,DualNucST vs STFlow,mse_ln_p_holm,0.4688,.4f,S-8
+S9,Alex,DualNucST,pcc_m,0.0778,.4f,S-8
+S9,Alex,DualNucST,pcc_h,0.1600,.4f,S-8
+S9,Alex,DualNucST,mse_ln,0.2821,.4f,S-8
+S9,Alex,STFlow,pcc_m,0.0648,.4f,S-8
+S9,Alex,STFlow,pcc_h,0.1218,.4f,S-8
+S9,Alex,STFlow,mse_ln,0.2949,.4f,S-8
+S9,Alex,DualNucST vs STFlow,pcc_m_wins,4,.0f,S-8
+S9,Alex,DualNucST vs STFlow,pcc_h_wins,4,.0f,S-8
+S9,Alex,DualNucST vs STFlow,mse_ln_wins,6,.0f,S-8
+S9,Alex,DualNucST vs STFlow,pcc_m_p_holm,0.3125,.4f,S-8
+S9,Alex,DualNucST vs STFlow,pcc_h_p_holm,0.3125,.4f,S-8
+S9,Alex,DualNucST vs STFlow,mse_ln_p_holm,0.0938,.4f,S-8
+S9,HEST-ccRCC,DualNucST,pcc_m,0.1429,.4f,S-8
+S9,HEST-ccRCC,DualNucST,pcc_h,0.2881,.4f,S-8
+S9,HEST-ccRCC,DualNucST,mse_ln,0.4855,.4f,S-8
+S9,HEST-ccRCC,STFlow,pcc_m,0.1128,.4f,S-8
+S9,HEST-ccRCC,STFlow,pcc_h,0.2372,.4f,S-8
+S9,HEST-ccRCC,STFlow,mse_ln,0.4850,.4f,S-8
+S9,HEST-ccRCC,DualNucST vs STFlow,pcc_m_wins,23,.0f,S-8
+S9,HEST-ccRCC,DualNucST vs STFlow,pcc_h_wins,21,.0f,S-8
+S9,HEST-ccRCC,DualNucST vs STFlow,mse_ln_wins,14,.0f,S-8
+S9,HEST-ccRCC,DualNucST vs STFlow,pcc_m_p_holm,7.15e-07,.2e,S-8
+S9,HEST-ccRCC,DualNucST vs STFlow,pcc_h_p_holm,3.34e-06,.2e,S-8
+S9,HEST-ccRCC,DualNucST vs STFlow,mse_ln_p_holm,0.8774,.4f,S-8
+S9,COLON MAP,DualNucST,pcc_m,0.2181,.4f,S-8
+S9,COLON MAP,DualNucST,pcc_h,0.2786,.4f,S-8
+S9,COLON MAP,DualNucST,mse_ln,0.7171,.4f,S-8
+S9,COLON MAP,STFlow,pcc_m,0.1670,.4f,S-8
+S9,COLON MAP,STFlow,pcc_h,0.2051,.4f,S-8
+S9,COLON MAP,STFlow,mse_ln,0.7193,.4f,S-8
+S9,COLON MAP,DualNucST vs STFlow,pcc_m_wins,13,.0f,S-8
+S9,COLON MAP,DualNucST vs STFlow,pcc_h_wins,14,.0f,S-8
+S9,COLON MAP,DualNucST vs STFlow,mse_ln_wins,7,.0f,S-8
+S9,COLON MAP,DualNucST vs STFlow,pcc_m_p_holm,0.0052,.4f,S-8
+S9,COLON MAP,DualNucST vs STFlow,pcc_h_p_holm,0.0013,.4f,S-8
+S9,COLON MAP,DualNucST vs STFlow,mse_ln_p_holm,0.4212,.4f,S-8
+S10,HER2ST to Alex,DualNucST,train_minutes,36.65,.2f,S-10
+S10,HER2ST to Alex,DualNucST,train_peak_gib,2.076,.3f,S-10
+S10,HER2ST to Alex,DualNucST,forward_seconds,1.942,.3f,S-10
+S10,HER2ST to Alex,DualNucST,infer_peak_gib,0.399,.3f,S-10
+S10,HER2ST to Alex,STFlow,train_minutes,25.58,.2f,S-10
+S10,HER2ST to Alex,STFlow,train_peak_gib,0.551,.3f,S-10
+S10,HER2ST to Alex,STFlow,forward_seconds,0.105,.3f,S-10
+S10,HER2ST to Alex,STFlow,infer_peak_gib,0.163,.3f,S-10
+S10,HER2ST to Alex,TRIPLEX,train_minutes,222.61,.2f,S-10
+S10,HER2ST to Alex,TRIPLEX,train_peak_gib,2.158,.3f,S-10
+S10,HER2ST to Alex,TRIPLEX,forward_seconds,5.619,.3f,S-10
+S10,HER2ST to Alex,TRIPLEX,infer_peak_gib,0.631,.3f,S-10
+S10,HER2ST to Alex,DualNucST,retrieval_fusion_seconds,2.404,.3f,S-10
+S10,HER2ST to Alex,DualNucST,bigraph_seconds,0.345,.3f,S-10
+S10,HER2ST to Alex,Macenko + CellViT,offline_seconds,4450.20,.2f,S-10
+S10,HER2ST to Alex,Macenko + CellViT,seconds_per_1000_spots,285.25,.2f,S-10
+S10,HER2ST to Alex,UNI-1024,offline_seconds,173.43,.2f,S-10
+S10,HER2ST to Alex,UNI-1024,seconds_per_1000_spots,11.12,.2f,S-10
+S3,Pooled,DualNucST vs both STFlow and TRIPLEX,simultaneous_pcc_m_wins,50,.0f,S-4
+S3,HEST-ccRCC,Grouped baselines,minimum_pcc_m_gain,0.0698,.4f,S-4
+S3,HEST-ccRCC,Grouped baselines,maximum_pcc_m_gain,0.1139,.4f,S-4
+S3,COLON MAP,Grouped baselines,minimum_pcc_m_gain,0.0985,.4f,S-4
+S3,COLON MAP,Grouped baselines,maximum_pcc_m_gain,0.1505,.4f,S-4
+S7A,HER2ST,Without nuclei,figure_7b_delta_pcc_m,-0.0014,.4f,Main p. 8 Fig. 7B
+S7A,HER2ST,Without slide calibration,figure_7b_delta_pcc_m,-0.0010,.4f,Main p. 8 Fig. 7B
+S7A,HER2ST,Without contrastive loss,figure_7b_delta_pcc_m,-0.0037,.4f,Main p. 8 Fig. 7B
+S7A,Alex,Without nuclei,figure_7b_delta_pcc_m,-0.0016,.4f,Main p. 8 Fig. 7B
+S7A,Alex,Without slide calibration,figure_7b_delta_pcc_m,-0.0011,.4f,Main p. 8 Fig. 7B
+S7A,Alex,Without contrastive loss,figure_7b_delta_pcc_m,-0.0063,.4f,Main p. 8 Fig. 7B
+S7A,HEST-ccRCC,Without nuclei,figure_7b_delta_pcc_m,-0.0023,.4f,Main p. 8 Fig. 7B
+S7A,HEST-ccRCC,Without slide calibration,figure_7b_delta_pcc_m,-0.0040,.4f,Main p. 8 Fig. 7B
+S7A,HEST-ccRCC,Without contrastive loss,figure_7b_delta_pcc_m,-0.0062,.4f,Main p. 8 Fig. 7B
+S7A,COLON MAP,Without nuclei,figure_7b_delta_pcc_m,-0.0139,.4f,Main p. 8 Fig. 7B
+S7A,COLON MAP,Without slide calibration,figure_7b_delta_pcc_m,0.0001,.4f,Main p. 8 Fig. 7B
+S7A,COLON MAP,Without contrastive loss,figure_7b_delta_pcc_m,-0.0167,.4f,Main p. 8 Fig. 7B
+S8A,HER2ST,Spatial-only,figure_7c_delta_pcc_m_thousandths,2.6,.1f,Main p. 8 Fig. 7C
+S8A,HER2ST,Gene-only,figure_7c_delta_pcc_m_thousandths,2.4,.1f,Main p. 8 Fig. 7C
+S8A,HER2ST,Dual-axis,figure_7c_delta_pcc_m_thousandths,4.3,.1f,Main p. 8 Fig. 7C
+S8A,Alex,Spatial-only,figure_7c_delta_pcc_m_thousandths,2.2,.1f,Main p. 8 Fig. 7C
+S8A,Alex,Gene-only,figure_7c_delta_pcc_m_thousandths,3.9,.1f,Main p. 8 Fig. 7C
+S8A,Alex,Dual-axis,figure_7c_delta_pcc_m_thousandths,5.7,.1f,Main p. 8 Fig. 7C
+S8A,HEST-ccRCC,Spatial-only,figure_7c_delta_pcc_m_thousandths,1.8,.1f,Main p. 8 Fig. 7C
+S8A,HEST-ccRCC,Gene-only,figure_7c_delta_pcc_m_thousandths,2.1,.1f,Main p. 8 Fig. 7C
+S8A,HEST-ccRCC,Dual-axis,figure_7c_delta_pcc_m_thousandths,3.5,.1f,Main p. 8 Fig. 7C
+S8A,COLON MAP,Spatial-only,figure_7c_delta_pcc_m_thousandths,3.6,.1f,Main p. 8 Fig. 7C
+S8A,COLON MAP,Gene-only,figure_7c_delta_pcc_m_thousandths,1.5,.1f,Main p. 8 Fig. 7C
+S8A,COLON MAP,Dual-axis,figure_7c_delta_pcc_m_thousandths,4.7,.1f,Main p. 8 Fig. 7C
+S8A,Across cohorts,Dual-axis CI range,pcc_m_ci95_low_min,0.0015,.4f,S-7
+S8A,Across cohorts,Dual-axis CI range,pcc_m_ci95_low_max,0.0038,.4f,S-7
+S8A,Across cohorts,Dual-axis CI range,mse_ln_ci95_high_min,-0.0170,.4f,S-7
+S8A,Across cohorts,Dual-axis CI range,mse_ln_ci95_high_max,-0.0053,.4f,S-7
